@@ -1768,22 +1768,25 @@ int main()
     // Генерация шерсти
     rebuildFur();
 
-    std::cout << "\n========================================"
+    std::cout << "========================================"
         << std::endl;
 
     std::cout << "FUR HAMSTER"
         << std::endl;
 
-    std::cout << "A FLUFFY 3D HAMSTER CREATED WITH C++ AND OPENGL"
-         std::endl;
-
-    std::cout << "PROCEDURAL MODELING AND THREE-LAYER FUR RENDERING"
+    std::cout << "ПУШИСТЫЙ 3D-ХОМЯК НА C++ И OPENGL"
         << std::endl;
 
-    std::cout << "INTERACTIVE CONTROLS AND SOFT LIGHTING"
+    std::cout << "ПРОЦЕДУРНОЕ МОДЕЛИРОВАНИЕ И ТРЕХСЛОЙНАЯ ШЕРСТЬ"
+        << std::endl;
+
+    std::cout << "ИНТЕРАКТИВНОЕ УПРАВЛЕНИЕ И МЯГКОЕ ОСВЕЩЕНИЕ"
         << std::endl;
 
     std::cout << "========================================"
+        << std::endl;
+
+    std::cout << "\nУПРАВЛЕНИЕ:"
         << std::endl;
 
     std::cout << "\nУПРАВЛЕНИЕ:"
