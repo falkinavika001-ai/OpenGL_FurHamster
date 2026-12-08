@@ -7,12 +7,15 @@ The project demonstrates procedural 3D modeling, multi-layer fur rendering, inte
 ## Preview
 
 ### Front View
+
 ![Hamster - Front View](screenshots/hamster-front.png)
 
 ### Side View
+
 ![Hamster - Side View](screenshots/hamster-side.png)
 
 ### Back View
+
 ![Hamster - Back View](screenshots/hamster-back.png)
 
 ## Features
@@ -30,11 +33,11 @@ The project demonstrates procedural 3D modeling, multi-layer fur rendering, inte
 
 ## Fur Rendering
 
-The fur system uses several layers to create a dense and natural-looking coat:
+The fur system uses three layers to create a dense and natural-looking coat:
 
-- **Undercoat** — provides the base volume and reduces visible gaps.
+- **Undercoat** — provides base volume and reduces visible gaps.
 - **Main fur layer** — creates the primary fluffy appearance.
-- **Additional fur layer** — improves coverage and visual detail.
+- **Additional fur layer** — improves surface coverage and visual detail.
 
 Individual strands vary in length, direction, and appearance to create a more natural surface.
 
@@ -56,9 +59,9 @@ Individual strands vary in length, direction, and appearance to create a more na
 
 - **C++20** — programming language.
 - **OpenGL** — graphics rendering.
-- **GLFW** — window management and input.
-- **GLAD** — OpenGL function loading.
-- **GLM** — mathematical operations and transformations.
+- **GLFW 3.5.1** — window management and input handling.
+- **GLAD 2** — OpenGL function loading.
+- **GLM** — mathematical operations and 3D transformations.
 
 ## Project Structure
 
@@ -67,31 +70,50 @@ OpenGL_FurHamster/
 │
 ├── README.md
 ├── OpenGL_FurHamster.slnx
+├── screenshots/
+│   ├── hamster-front.png
+│   ├── hamster-side.png
+│   └── hamster-back.png
 │
 └── OpenGL_FurHamster/
     ├── OpenGL_FurHamster.cpp
     ├── OpenGL_FurHamster.vcxproj
-    └── OpenGL_FurHamster.vcxproj.filters
+    ├── OpenGL_FurHamster.vcxproj.filters
+    │
+    └── dependencies/
+        ├── glad/
+        │   ├── include/
+        │   └── src/
+        │       └── gl.c
+        │
+        ├── glfw/
+        │   ├── include/
+        │   └── lib-vc2026/
+        │       └── glfw3.lib
+        │
+        └── glm/
+            └── glm/
 ```
 
 ## Requirements
 
-- Windows
-- Visual Studio
-- C++20 compatible compiler
-- OpenGL
-- GLFW
-- GLAD
-- GLM
+- Windows 10 or Windows 11.
+- Visual Studio 2026.
+- Desktop development with C++ workload.
+- MSVC v145 toolset.
+- Windows SDK.
+
+All required third-party libraries are included in the repository. No separate library downloads are required.
 
 ## Build and Run
 
 1. Clone or download this repository.
 2. Open `OpenGL_FurHamster.slnx` in Visual Studio.
-3. Configure the required libraries.
-4. Select `Release | x64`.
-5. Build the project.
-6. Run the generated executable.
+3. Select the `Release` configuration and `x64` platform.
+4. Build the solution using **Build → Build Solution**.
+5. Run `OpenGL_FurHamster.exe` from the generated `x64/Release` directory.
+
+The project uses relative dependency paths, so it can be placed in any directory without manually changing library paths.
 
 ## About
 
