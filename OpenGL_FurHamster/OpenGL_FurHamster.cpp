@@ -1714,7 +1714,7 @@ int main()
     GLFWwindow* window = glfwCreateWindow(
         WINDOW_WIDTH,
         WINDOW_HEIGHT,
-        "Laboratory Work 9 - Fur Hamster",
+        "Fur Hamster",
         nullptr,
         nullptr
     );
