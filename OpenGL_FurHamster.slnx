@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="OpenGL_FurHamster/OpenGL_FurHamster.vcxproj" />
+  <Project Path="OpenGL_FurHamster/OpenGL_FurHamster.vcxproj" Id="aa3e4205-4c88-4c7b-84f6-8117b16af21b" />
 </Solution>
