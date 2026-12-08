@@ -1,35 +1,68 @@
 # Fur Hamster
 
-A 3D fluffy hamster created with C++ and OpenGL.
+A fluffy 3D hamster created with C++ and OpenGL.
 
-The project focuses on procedural 3D modeling, multi-layer fur rendering, interactive camera controls, and realistic lighting.
+The project demonstrates procedural 3D modeling, multi-layer fur rendering, interactive controls, and soft lighting.
+
+## Preview
+
+### Front View
+![Hamster - Front View](screenshots/hamster-front.png)
+
+### Side View
+![Hamster - Side View](screenshots/hamster-side.png)
+
+### Back View
+![Hamster - Back View](screenshots/hamster-back.png)
 
 ## Features
 
-- Procedurally generated 3D hamster model.
-- Multi-layer fur system with individual hair strands.
+- Procedurally constructed 3D hamster model.
+- Multi-layer fur rendering.
+- Individual fur strands with adjustable geometry.
+- Dense undercoat for a soft and fluffy appearance.
 - Adjustable fur density and length.
 - Multiple fur color options.
 - Soft lighting with multiple light sources.
-- Mouse-controlled model rotation.
+- Interactive camera rotation.
 - Camera zoom.
-- Detailed fluffy cheeks, belly, ears, paws, and body.
+- Detailed facial features, ears, cheeks, belly, and paws.
+
+## Fur Rendering
+
+The fur system uses several layers to create a dense and natural-looking coat:
+
+- **Undercoat** — provides the base volume and reduces visible gaps.
+- **Main fur layer** — creates the primary fluffy appearance.
+- **Additional fur layer** — improves coverage and visual detail.
+
+Individual strands vary in length, direction, and appearance to create a more natural surface.
+
+## Controls
+
+| Action | Control |
+|---|---|
+| Rotate the hamster | Mouse drag |
+| Zoom in and out | Mouse wheel |
+| Change fur density | Density control |
+| Change fur length | Length control |
+| Change fur color | Color selection |
 
 ## Technologies
 
-- **C++20** — core programming language.
-- **OpenGL** — 3D rendering.
-- **GLFW** — window management and input handling.
+- **C++20** — programming language.
+- **OpenGL** — graphics rendering.
+- **GLFW** — window management and input.
 - **GLAD** — OpenGL function loading.
-- **GLM** — mathematical operations and 3D transformations.
+- **GLM** — mathematical operations and transformations.
 
 ## Project Structure
 
 ```text
 OpenGL_FurHamster/
 │
-├── OpenGL_FurHamster.slnx
 ├── README.md
+├── OpenGL_FurHamster.slnx
 │
 └── OpenGL_FurHamster/
     ├── OpenGL_FurHamster.cpp
@@ -47,21 +80,17 @@ OpenGL_FurHamster/
 - GLAD
 - GLM
 
-## Building and Running
+## Build and Run
 
-1. Clone or download the repository.
+1. Clone or download this repository.
 2. Open `OpenGL_FurHamster.slnx` in Visual Studio.
-3. Make sure the required libraries are installed and configured.
-4. Select the `Release | x64` configuration.
+3. Configure the required libraries.
+4. Select `Release | x64`.
 5. Build the project.
 6. Run the generated executable.
 
-## Project Goals
+## About
 
-The main goal is to create a detailed and visually appealing 3D hamster with soft, dense fur.
+Fur Hamster is a 3D graphics project focused on creating a soft, detailed, and interactive furry character.
 
-Special attention is given to fur distribution, hair geometry, lighting, and the smooth appearance of the model from different viewing angles.
-
----
-
-**Fur Hamster** — a small 3D graphics project focused on fluffy character rendering.
+The main emphasis is on fur distribution, individual hair geometry, lighting, and the appearance of the model from different viewing angles.
