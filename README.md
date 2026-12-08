@@ -42,11 +42,15 @@ Individual strands vary in length, direction, and appearance to create a more na
 
 | Action | Control |
 |---|---|
-| Rotate the hamster | Mouse drag |
+| Rotate the hamster | Hold left mouse button and drag |
 | Zoom in and out | Mouse wheel |
-| Change fur density | Density control |
-| Change fur length | Length control |
-| Change fur color | Color selection |
+| Increase fur density | `+` |
+| Decrease fur density | `-` |
+| Increase fur length | `]` |
+| Decrease fur length | `[` |
+| Change fur color | `1`, `2`, `3`, `4` |
+| Reset settings | `R` |
+| Close the application | `Esc` |
 
 ## Technologies
 
