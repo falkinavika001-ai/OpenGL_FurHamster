@@ -1771,16 +1771,16 @@ int main()
     std::cout << "\n========================================"
         << std::endl;
 
-    std::cout << "ЛАБОРАТОРНАЯ РАБОТА 9"
+    std::cout << "FUR HAMSTER"
         << std::endl;
 
-    std::cout << "РЕАЛИЗАЦИЯ МЕТОДА ОТРИСОВКИ ШЕРСТИ"
+    std::cout << "A FLUFFY 3D HAMSTER CREATED WITH C++ AND OPENGL"
+         std::endl;
+
+    std::cout << "PROCEDURAL MODELING AND THREE-LAYER FUR RENDERING"
         << std::endl;
 
-    std::cout << "МОДЕЛЬ: ПУШИСТЫЙ ХОМЯК"
-        << std::endl;
-
-    std::cout << "МЕТОД: ТРЁХСЛОЙНАЯ ШЕРСТЬ + ПЛАВНЫЕ ЦВЕТОВЫЕ ПЕРЕХОДЫ + МЯГКОЕ ОСВЕЩЕНИЕ"
+    std::cout << "INTERACTIVE CONTROLS AND SOFT LIGHTING"
         << std::endl;
 
     std::cout << "========================================"
