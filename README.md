@@ -1,8 +1,8 @@
 # Fur Hamster
 
-A fluffy 3D hamster created with C++ and OpenGL.
+An interactive fluffy 3D hamster created with C++20 and OpenGL.
 
-The project demonstrates procedural 3D modeling, multi-layer fur rendering, interactive controls, and soft lighting.
+The project demonstrates procedural 3D modeling, multi-layer fur generation, individual fur strands, interactive camera controls, and soft lighting.
 
 ## Preview
 
@@ -25,7 +25,7 @@ The project demonstrates procedural 3D modeling, multi-layer fur rendering, inte
 - Individual fur strands with adjustable geometry.
 - Dense undercoat for a soft and fluffy appearance.
 - Adjustable fur density and length.
-- Multiple fur color options.
+- Four fur color modes.
 - Soft lighting with multiple light sources.
 - Interactive camera rotation.
 - Camera zoom.
@@ -35,17 +35,17 @@ The project demonstrates procedural 3D modeling, multi-layer fur rendering, inte
 
 The fur system uses three layers to create a dense and natural-looking coat:
 
-- **Undercoat** — provides base volume and reduces visible gaps.
-- **Main fur layer** — creates the primary fluffy appearance.
-- **Additional fur layer** — improves surface coverage and visual detail.
+- **Undercoat** — provides base volume and helps reduce visible gaps.
+- **Middle layer** — builds up the main volume of the coat.
+- **Outer layer** — creates the fluffy silhouette and improves surface detail.
 
-Individual strands vary in length, direction, and appearance to create a more natural surface.
+Individual strands vary in length, direction, and shape to create a more natural appearance.
 
 ## Controls
 
 | Action | Control |
 |---|---|
-| Rotate the hamster | Hold left mouse button and drag |
+| Rotate the hamster | Hold the left mouse button and drag |
 | Zoom in and out | Mouse wheel |
 | Increase fur density | `+` |
 | Decrease fur density | `-` |
@@ -58,41 +58,58 @@ Individual strands vary in length, direction, and appearance to create a more na
 ## Technologies
 
 - **C++20** — programming language.
-- **OpenGL** — graphics rendering.
+- **OpenGL** — real-time graphics rendering.
 - **GLFW 3.5.1** — window management and input handling.
 - **GLAD 2** — OpenGL function loading.
-- **GLM** — mathematical operations and 3D transformations.
+- **GLM** — vector and matrix mathematics.
+- **Visual Studio 2026** — development environment.
+- **MSVC v145** — C++ compiler toolset.
 
 ## Project Structure
+
+The project is organized into separate modules to make the source code easier to maintain and extend.
 
 ```text
 OpenGL_FurHamster/
 │
 ├── README.md
-├── OpenGL_FurHamster.slnx
-├── screenshots/
-│   ├── hamster-front.png
-│   ├── hamster-side.png
-│   └── hamster-back.png
+├── OpenGL_FurHamster_2.slnx
 │
-└── OpenGL_FurHamster/
-    ├── OpenGL_FurHamster.cpp
-    ├── OpenGL_FurHamster.vcxproj
-    ├── OpenGL_FurHamster.vcxproj.filters
-    │
-    └── dependencies/
-        ├── glad/
-        │   ├── include/
-        │   └── src/
-        │       └── gl.c
-        │
-        ├── glfw/
-        │   ├── include/
-        │   └── lib-vc2026/
-        │       └── glfw3.lib
-        │
-        └── glm/
-            └── glm/
+├── include/
+│   └── FurHamster.h
+│
+├── src/
+│   ├── Application.cpp
+│   ├── AppState.cpp
+│   ├── CameraController.cpp
+│   ├── FurGenerator.cpp
+│   ├── FurRenderer.cpp
+│   ├── HamsterGeometry.cpp
+│   ├── ShaderProgram.cpp
+│   └── main.cpp
+│
+├── OpenGL_FurHamster_2/
+│   ├── OpenGL_FurHamster_2.vcxproj
+│   └── OpenGL_FurHamster_2.vcxproj.filters
+│
+├── dependencies/
+│   ├── glad/
+│   │   ├── include/
+│   │   └── src/
+│   │       └── gl.c
+│   │
+│   ├── glfw/
+│   │   ├── include/
+│   │   └── lib-vc2026/
+│   │       └── glfw3.lib
+│   │
+│   └── glm/
+│       └── glm/
+│
+└── screenshots/
+    ├── hamster-front.png
+    ├── hamster-side.png
+    └── hamster-back.png
 ```
 
 ## Requirements
@@ -102,21 +119,32 @@ OpenGL_FurHamster/
 - Desktop development with C++ workload.
 - MSVC v145 toolset.
 - Windows SDK.
+- x64 target platform.
 
-All required third-party libraries are included in the repository. No separate library downloads are required.
+### Dependencies
+
+The project uses the following libraries:
+
+- **GLFW 3.5.1** — window creation and input handling.
+- **GLAD 2** — loading OpenGL functions.
+- **GLM** — mathematical operations and 3D transformations.
+- **OpenGL** — graphics rendering through the Windows system library `opengl32.lib`.
+
+GLAD is compiled from `gl.c`. GLM is a header-only library and does not require a separate build step.
 
 ## Build and Run
 
 1. Clone or download this repository.
-2. Open `OpenGL_FurHamster.slnx` in Visual Studio.
-3. Select the `Release` configuration and `x64` platform.
-4. Build the solution using **Build → Build Solution**.
-5. Run `OpenGL_FurHamster.exe` from the generated `x64/Release` directory.
+2. Make sure the required dependencies are available in the `dependencies/` directory.
+3. Open `OpenGL_FurHamster_2.slnx` in Visual Studio 2026.
+4. Select the `Release` configuration and `x64` platform.
+5. Build the solution using **Build → Build Solution**.
+6. Run the generated executable from the `x64/Release` output directory.
 
-The project uses relative dependency paths, so it can be placed in any directory without manually changing library paths.
+The project should use relative paths to its dependencies instead of machine-specific directories. If Visual Studio cannot find a header or library, check the **Additional Include Directories** and **Additional Library Directories** project settings.
 
 ## About
 
-Fur Hamster is a 3D graphics project focused on creating a soft, detailed, and interactive furry character.
+Fur Hamster is a standalone 3D graphics project focused on creating a soft, detailed, and interactive furry character.
 
-The main emphasis is on fur distribution, individual hair geometry, lighting, and the appearance of the model from different viewing angles.
+Its main focus is the procedural distribution of fur, geometry of individual strands, layered rendering, lighting, and the appearance of the model from different viewing angles.
