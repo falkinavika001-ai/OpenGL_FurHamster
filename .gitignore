@@ -1,0 +1,30 @@
+
+# Visual Studio
+.vs/
+**/.vs/
+*.suo
+*.user
+*.vcxproj.user
+*.VC.db
+*.opendb
+
+# Build files
+x64/
+**/x64/
+Debug/
+Release/
+**/Debug/
+**/Release/
+
+# Intermediate files
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.pch
+*.ipch
+*.tlog
+*.lastbuildstate
+
+# Executables
+*.exe
