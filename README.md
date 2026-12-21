@@ -1,75 +1,84 @@
 # Fur Hamster
 
-An interactive fluffy 3D hamster created with C++20 and OpenGL.
+Интерактивная пушистая 3D-модель хомяка, созданная с использованием
+C++20 и OpenGL.
 
-The project demonstrates procedural 3D modeling, multi-layer fur generation, individual fur strands, interactive camera controls, and soft lighting.
+Проект демонстрирует процедурное 3D-моделирование, генерацию
+многослойного меха, отдельные волоски, интерактивное управление камерой
+и мягкое освещение.
 
-## Preview
+## Предварительный просмотр
 
-### Front View
+### Вид спереди
 
-![Hamster - Front View](screenshots/hamster-front.png)
+![Хомяк --- вид спереди](screenshots/hamster-front.png)
 
-### Side View
+### Вид сбоку
 
-![Hamster - Side View](screenshots/hamster-side.png)
+![Хомяк --- вид сбоку](screenshots/hamster-side.png)
 
-### Back View
+### Вид сзади
 
-![Hamster - Back View](screenshots/hamster-back.png)
+![Хомяк --- вид сзади](screenshots/hamster-back.png)
 
-## Features
+## Возможности
 
-- Procedurally constructed 3D hamster model.
-- Multi-layer fur rendering.
-- Individual fur strands with adjustable geometry.
-- Dense undercoat for a soft and fluffy appearance.
-- Adjustable fur density and length.
-- Four fur color modes.
-- Soft lighting with multiple light sources.
-- Interactive camera rotation.
-- Camera zoom.
-- Detailed facial features, ears, cheeks, belly, and paws.
+-   Процедурное создание 3D-модели хомяка.
+-   Отрисовка многослойного меха.
+-   Отдельные волоски с настраиваемой геометрией.
+-   Плотный подшёрсток для создания мягкого и пушистого внешнего вида.
+-   Настройка плотности и длины меха.
+-   Четыре режима окраски меха.
+-   Мягкое освещение с использованием нескольких источников света.
+-   Интерактивное вращение камеры.
+-   Масштабирование изображения с помощью камеры.
+-   Детализированные черты мордочки, уши, щёки, живот и лапы.
 
-## Fur Rendering
+## Система отрисовки меха
 
-The fur system uses three layers to create a dense and natural-looking coat:
+Для создания густого и естественно выглядящего меха используется три
+слоя:
 
-- **Undercoat** — provides base volume and helps reduce visible gaps.
-- **Middle layer** — builds up the main volume of the coat.
-- **Outer layer** — creates the fluffy silhouette and improves surface detail.
+-   **Подшёрсток** --- формирует базовый объём и помогает уменьшить
+    видимые промежутки.
+-   **Средний слой** --- создаёт основную массу меха.
+-   **Внешний слой** --- формирует пушистый силуэт и повышает
+    детализацию поверхности.
 
-Individual strands vary in length, direction, and shape to create a more natural appearance.
+Отдельные волоски различаются по длине, направлению и форме, благодаря
+чему мех выглядит более естественно.
 
-## Controls
+## Управление
 
-| Action | Control |
-|---|---|
-| Rotate the hamster | Hold the left mouse button and drag |
-| Zoom in and out | Mouse wheel |
-| Increase fur density | `+` |
-| Decrease fur density | `-` |
-| Increase fur length | `]` |
-| Decrease fur length | `[` |
-| Change fur color | `1`, `2`, `3`, `4` |
-| Reset settings | `R` |
-| Close the application | `Esc` |
+  Действие                   Клавиша или команда
+  -------------------------- ------------------------------------------------
+  Вращение хомяка            Удерживать левую кнопку мыши и перемещать мышь
+  Приближение и отдаление    Колесо мыши
+  Увеличить плотность меха   `+`
+  Уменьшить плотность меха   `-`
+  Увеличить длину меха       `]`
+  Уменьшить длину меха       `[`
+  Изменить цвет меха         `1`, `2`, `3`, `4`
+  Сбросить настройки         `R`
+  Закрыть приложение         `Esc`
 
-## Technologies
+## Используемые технологии
 
-- **C++20** — programming language.
-- **OpenGL** — real-time graphics rendering.
-- **GLFW 3.5.1** — window management and input handling.
-- **GLAD 2** — OpenGL function loading.
-- **GLM** — vector and matrix mathematics.
-- **Visual Studio 2026** — development environment.
-- **MSVC v145** — C++ compiler toolset.
+-   **C++20** --- язык программирования.
+-   **OpenGL** --- отрисовка графики в реальном времени.
+-   **GLFW 3.5.1** --- создание окна и обработка пользовательского
+    ввода.
+-   **GLAD 2** --- загрузка функций OpenGL.
+-   **GLM** --- математические операции с векторами и матрицами.
+-   **Visual Studio 2026** --- среда разработки.
+-   **MSVC v145** --- набор инструментов компилятора C++.
 
-## Project Structure
+## Структура проекта
 
-The project is organized into separate modules to make the source code easier to maintain and extend.
+Проект разделён на отдельные модули, что упрощает сопровождение и
+дальнейшее расширение исходного кода.
 
-```text
+``` text
 OpenGL_FurHamster/
 │
 ├── README.md
@@ -112,39 +121,51 @@ OpenGL_FurHamster/
     └── hamster-back.png
 ```
 
-## Requirements
+## Требования
 
-- Windows 10 or Windows 11.
-- Visual Studio 2026.
-- Desktop development with C++ workload.
-- MSVC v145 toolset.
-- Windows SDK.
-- x64 target platform.
+-   Windows 10 или Windows 11.
+-   Visual Studio 2026.
+-   Рабочая нагрузка «Разработка классических приложений на C++».
+-   Набор инструментов MSVC v145.
+-   Windows SDK.
+-   Целевая платформа x64.
 
-### Dependencies
+### Зависимости
 
-The project uses the following libraries:
+В проекте используются следующие библиотеки:
 
-- **GLFW 3.5.1** — window creation and input handling.
-- **GLAD 2** — loading OpenGL functions.
-- **GLM** — mathematical operations and 3D transformations.
-- **OpenGL** — graphics rendering through the Windows system library `opengl32.lib`.
+-   **GLFW 3.5.1** --- создание окна и обработка пользовательского
+    ввода.
+-   **GLAD 2** --- загрузка функций OpenGL.
+-   **GLM** --- математические операции и 3D-преобразования.
+-   **OpenGL** --- отрисовка графики с использованием системной
+    библиотеки Windows `opengl32.lib`.
 
-GLAD is compiled from `gl.c`. GLM is a header-only library and does not require a separate build step.
+Файл GLAD `gl.c` компилируется вместе с проектом. GLM является
+библиотекой, состоящей только из заголовочных файлов, поэтому отдельная
+сборка для неё не требуется.
 
-## Build and Run
+## Сборка и запуск
 
-1. Clone or download this repository.
-2. Make sure the required dependencies are available in the `dependencies/` directory.
-3. Open `OpenGL_FurHamster_2.slnx` in Visual Studio 2026.
-4. Select the `Release` configuration and `x64` platform.
-5. Build the solution using **Build → Build Solution**.
-6. Run the generated executable from the `x64/Release` output directory.
+1.  Клонируйте репозиторий или скачайте его архив.
+2.  Убедитесь, что необходимые зависимости находятся в каталоге
+    `dependencies/`.
+3.  Откройте файл `OpenGL_FurHamster_2.slnx` в Visual Studio 2026.
+4.  Выберите конфигурацию `Release` и платформу `x64`.
+5.  Соберите решение через меню **Build → Build Solution**.
+6.  Запустите созданный исполняемый файл из каталога `x64/Release`.
 
-The project should use relative paths to its dependencies instead of machine-specific directories. If Visual Studio cannot find a header or library, check the **Additional Include Directories** and **Additional Library Directories** project settings.
+В проекте должны использоваться относительные пути к зависимостям, а не
+пути, привязанные к конкретному компьютеру. Если Visual Studio не может
+найти заголовочный файл или библиотеку, проверьте параметры проекта
+**Additional Include Directories** и **Additional Library Directories**.
 
-## About
+## О проекте
 
-Fur Hamster is a standalone 3D graphics project focused on creating a soft, detailed, and interactive furry character.
+Fur Hamster --- самостоятельный проект в области 3D-графики, посвящённый
+созданию мягкого, детализированного и интерактивного пушистого
+персонажа.
 
-Its main focus is the procedural distribution of fur, geometry of individual strands, layered rendering, lighting, and the appearance of the model from different viewing angles.
+Основное внимание уделено процедурному распределению меха, геометрии
+отдельных волосков, многослойной отрисовке, освещению и внешнему виду
+модели при просмотре с разных ракурсов.
